@@ -1,0 +1,23 @@
+:root {
+    /* 색상 */
+    --color-primary:#304669;
+    --color-font:#fff;
+    /* 글자 */
+    --font-size-sm: 0.875rem;    /* 14px */
+    --font-size-xl: 2rem;    /* 32px */
+    --font-size-xxl: 3.375rem;    /* 54px */
+
+    --font-weight-md: 500;    /* 54px */
+
+    --letter-spacing-sm:-0.02rem; /* 행간 -2% */
+    --letter-spacing-md:-0.06rem; /* 행간 -6% */
+    /* 크기 */
+    --width-bg: 402px; /* 배경 가로 크기 */
+    --height-bg: 874px;
+    /* 여백 */
+    --spacing-xs: 4px;
+    --spacing-md: 12px;
+    --spacing-lg: 26px;
+    --spacing-xl: 30px;
+    /* 기타 */
+}
